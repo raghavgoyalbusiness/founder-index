@@ -729,6 +729,19 @@
     ]
   },
   {
+    "name": "CodeTrendy",
+    "url": "https://codetrendy.com/",
+    "what": "Permanent listing page for a new startup, dev tool or product",
+    "stage": "launch",
+    "category": "Discovery listing",
+    "tags": [
+      "directory"
+    ],
+    "why": "Free listing needs a badge on your homepage and waits at least 30 days. Paid from $21, live at once.",
+    "addedBy": "CodeTrendy",
+    "lastChecked": "2026-12-26"
+  },
+  {
     "name": "There's An AI For That",
     "url": "https://theresanaiforthat.com/",
     "what": "The default directory for AI products",

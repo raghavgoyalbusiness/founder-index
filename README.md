@@ -9,7 +9,7 @@ week, and the answer is two or three resources rather than forty.
 
 **→ [raghavgoyalbusiness.github.io/founder-index](https://raghavgoyalbusiness.github.io/founder-index/)**
 
-**211 resources · 12 stages · 30 tags · 5 curated stacks**
+**212 resources · 12 stages · 30 tags · 5 curated stacks**
 
 ---
 
@@ -27,7 +27,7 @@ public git history, so you can verify that claim yourself rather than taking it 
 
 ## Honest about uncertainty
 
-49 of the 211 entries carry `"verify": true`. That means the link or the description was
+49 of the 212 entries carry `"verify": true`. That means the link or the description was
 inferred from a name in the original notes and nobody has confirmed it since — the tool might
 be misnamed, dead, or something other than what we assumed.
 
